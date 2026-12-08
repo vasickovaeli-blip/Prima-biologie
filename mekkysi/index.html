@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101c2a">
+<title>Měkkýší detektivové · 2.A</title>
+<style>
+:root { color-scheme: dark; --bg:#0d1723; --panel:#162536; --panel2:#1d3043; --edge:#345267; --text:#f4f8fa; --muted:#bad0db; --teal:#65e3ce; --gold:#ffd28a; --purple:#c7aeff; --shadow:0 12px 40px #0005; }
+*{box-sizing:border-box} html{height:100%;scroll-behavior:smooth} body{margin:0;min-height:100%;background:radial-gradient(ellipse at 12% 10%,#214256 0,transparent 36%),radial-gradient(ellipse at 90% 92%,#28334f 0,transparent 43%),var(--bg);color:var(--text);font:500 17px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif} button,input{font:inherit} button{cursor:pointer;touch-action:manipulation;user-select:none} button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px} button:disabled{opacity:.42;cursor:not-allowed}.app{max-width:1320px;margin:auto;padding:20px clamp(14px,3vw,42px) 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#1f514b;border:1px solid #65e3ce88;font-size:26px}.eyebrow{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.brand h1{font-size:clamp(23px,3.4vw,36px);line-height:1.13;letter-spacing:-.03em;margin:2px 0}.top-actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid #618093;background:#1e374a;color:var(--text);border-radius:13px;padding:12px 17px;min-height:47px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s,transform .15s}.btn:hover:not(:disabled){background:#31546a}.btn:active:not(:disabled){transform:scale(.97)}.btn.primary{background:var(--teal);border-color:var(--teal);color:#08242a}.btn.primary:hover:not(:disabled){background:#99fae8}.btn.gold{background:var(--gold);color:#263040;border-color:var(--gold)}.btn.ghost{background:transparent;border-color:#446276}.btn.icon-btn{min-width:50px;padding:10px;font-size:19px}.small{font-size:13px;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(270px,.88fr);gap:20px;align-items:start}.card{background:linear-gradient(150deg,#1b3143,#142432);border:1px solid #3c6171;border-radius:24px;box-shadow:var(--shadow);overflow:hidden}.quiz-card{min-height:510px;display:flex;flex-direction:column}.quiz-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 26px 8px}.pill{border:1px solid #5b7a89;background:#1e3746;border-radius:99px;color:#d4edf0;padding:7px 12px;font-weight:800;font-size:13px}.progress{height:6px;margin:10px 26px 0;background:#33495a;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:var(--teal);transition:width .25s}.question-area{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px 32px 26px;text-align:center;min-height:235px}.glyph{font-size:43px;line-height:1;margin-bottom:20px;opacity:.96}.question{font-size:clamp(24px,3.15vw,39px);font-weight:800;letter-spacing:-.03em;line-height:1.3;max-width:820px}.answer{margin:0 24px 23px;border:1px solid #73d5be88;background:linear-gradient(130deg,#204b48,#223c46);padding:18px 22px;border-radius:16px}.answer .answer-label{color:var(--teal);font-size:13px;letter-spacing:.09em;font-weight:900;text-transform:uppercase}.answer h2{margin:5px 0 4px;font-size:clamp(25px,3vw,35px);line-height:1.2}.answer p{margin:0;color:#e1f6ee;font-size:16px}.card-footer{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;padding:16px 24px 22px;border-top:1px solid #395365;background:#132533}.card-footer .primary{flex:1;min-width:180px}.scores{padding:21px}.scores h2{font-size:22px;margin:0 0 6px}.scores .tip{color:var(--muted);font-size:13px;margin:0 0 16px}.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.team{background:#102230;border:1px solid #39576b;border-radius:15px;padding:12px}.team:nth-child(1){--team:#62dace}.team:nth-child(2){--team:#ffce85}.team:nth-child(3){--team:#c9b0ff}.team:nth-child(4){--team:#fb9dab}.team:nth-child(5n){--team:#98dbff}.team:nth-child(5n + 1){--team:#65e3ce}.team-title{font-size:12px;font-weight:900;letter-spacing:.03em;color:var(--team);margin-bottom:6px}.points{font-size:36px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.2;text-align:center;margin:2px 0 9px}.stepper{display:flex;gap:8px}.stepper button{flex:1;min-width:0;font-size:22px;padding:5px 0;min-height:41px;border-radius:10px;background:#284456;color:white;border:1px solid #537084;font-weight:800}.stepper button:hover{background:#416277}.stepper button.add{background:#276259;color:#cafff2;border-color:#48a595}.team-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 15px}.team-controls .btn{min-height:43px;padding:8px 11px;font-size:13px}.team-counter{font-weight:850;color:var(--gold);font-variant-numeric:tabular-nums}.scores-foot{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:15px}.winner{margin-top:14px;color:var(--gold);font-size:14px;font-weight:700;min-height:22px}.instructions{padding:18px 21px;margin-top:17px}.instructions summary{cursor:pointer;font-weight:800}.instructions p{color:var(--muted);font-size:14px;margin-bottom:0}.foot-note{font-size:12px;color:#9eb4c2;text-align:center;margin-top:24px}.hidden{display:none!important}.count{font-variant-numeric:tabular-nums}.kbd{display:inline-block;border:1px solid #49697b;border-bottom-width:3px;border-radius:5px;padding:0 6px;font-size:12px;background:#162d3d;color:#cce1e8}.modal-back{position:fixed;inset:0;background:#03090bd9;display:grid;place-items:center;z-index:20;padding:18px}.modal{max-width:480px;background:#1a3040;border:1px solid #76a3ae;border-radius:20px;padding:25px;box-shadow:var(--shadow)}.modal h2{margin:0 0 6px}.modal p{color:var(--muted)}.modal-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:23px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:850px){.layout{grid-template-columns:1fr}.team-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.quiz-card{min-height:470px}}@media(max-width:580px){.app{padding:13px 10px 30px}.top{padding:5px}.brand-mark{width:43px;height:43px}.top-actions .btn{font-size:13px;padding:9px 10px}.quiz-card{min-height:430px}.quiz-card-head{padding:16px 16px 8px}.progress{margin:9px 16px 0}.question-area{padding:23px 15px;min-height:215px}.glyph{font-size:34px;margin-bottom:13px}.question{font-size:clamp(22px,6vw,29px)}.answer{margin:0 13px 13px;padding:12px 16px}.answer h2{font-size:24px}.answer p{font-size:14px}.card-footer{padding:13px;gap:8px}.card-footer .btn{padding:9px 10px;font-size:14px}.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.final-item .qrow{flex-direction:column;align-items:stretch}}@media print{body{background:white;color:black}.top-actions,.card-footer,.scores,.instructions,.foot-note{display:none!important}.app{max-width:none;padding:0}.layout{display:block}.card{border:0;box-shadow:none;background:white}.quiz-card{min-height:auto}.question-area{min-height:0}.answer{color:black;background:white;border:1px solid black}.answer *{color:black!important}}
+.illustration{width:min(100%,390px);margin:0 auto 15px}.illustration svg{width:100%;height:auto;display:block}.question-area:has(.illustration:not(.hidden)){padding-top:16px;min-height:0}.question-area:has(.illustration:not(.hidden)) .question{font-size:clamp(20px,2.4vw,31px)}.glyph.hidden,.illustration.hidden{display:none}@media(max-width:500px){.question-area{padding-inline:15px}.card-footer .btn{flex:1;min-width:0}.card-footer .primary{order:-1;flex:0 0 100%}}
+</style>
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div class="brand"><div class="brand-mark" aria-hidden="true">🐚</div><div><div class="eyebrow">Biologie · 2.A · Opakování</div><h1>Měkkýší detektivové</h1></div></div>
+    <div class="top-actions"><button class="btn ghost" id="shuffle" title="Zamíchat pořadí otázek">⇄ Zamíchat</button><button class="btn ghost" id="full" title="Celá obrazovka">⛶ Celá obrazovka</button></div>
+  </header>
+  <section id="quizSection" class="layout" aria-label="Otázky o měkkýších">
+    <div class="card quiz-card">
+      <div class="quiz-card-head"><div class="pill" id="category">🧫 Poznej organismus</div><div class="pill count" id="counter">Karta 1 / 30</div></div>
+      <div class="progress" aria-hidden="true"><span id="progress" style="width:3.33%"></span></div>
+      <div class="question-area"><div class="glyph" id="glyph" aria-hidden="true">🔍</div><div class="illustration hidden" id="illustration"></div><div class="question" id="question" aria-live="polite"></div></div>
+      <div class="answer hidden" id="answer" aria-live="polite"><div class="answer-label">✓ Správná odpověď</div><h2 id="answerTitle"></h2><p id="answerWhy"></p></div>
+      <div class="card-footer"><button class="btn ghost" id="prev">← Předchozí</button><button class="btn primary" id="reveal">Odhalit odpověď</button><button class="btn ghost" id="next">Další →</button></div>
+    </div>
+    <aside class="card scores" aria-label="Bodování družstev">
+      <h2>🏆 Body družstev</h2><p class="tip">Za správnou odpověď 1 bod, za vysvětlení nebo opravu tvrzení další 1 bod. Pomocí + a − uprav skóre.</p>
+      <div class="team-controls"><button class="btn ghost" data-team-count="-1" aria-label="Ubrat jedno družstvo">− Tým</button><span class="team-counter" id="teamCount">4 týmy</span><button class="btn ghost" data-team-count="1" aria-label="Přidat jedno družstvo">+ Tým</button></div><div class="team-grid" id="teams"></div><div class="winner" id="winner" aria-live="polite"></div>
+      <div class="scores-foot"><span class="small">Skóre se ukládá v tomto prohlížeči</span><button class="btn ghost" id="reset">↻ Nová hra</button></div>
+    </aside>
+  </section>
+  <details class="card instructions"><summary>Jak hru ovládat a pravidla</summary><p>Promítni hru na tabuli nebo spusť na dotykovém panelu. Všech 30 otázek tvoří jediné kolo: obrázkové úlohy, poznávačka a otázky na souvislosti se střídají s tvrzeními ANO/NE. Družstva se poradí a zapíšou odpověď. Kliknutím na „Odhalit odpověď“ zobrazíš řešení a vysvětlení. Za odpověď a její vysvětlení může tým získat 0–2 body. <strong>Klávesnice:</strong> šipky ← → mění karty, mezerník odhalí odpověď, F přepne celou obrazovku. Pořadí otázek můžeš zamíchat. Hra funguje bez připojení k internetu.</p></details>
+  <div class="foot-note">Plži, mlži a hlavonožci · vše v jediném HTML souboru</div>
+</main>
+<div class="modal-back hidden" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading"><div class="modal"><h2 id="modalHeading">Začít novou hru?</h2><p>Vynuluje se skóre všech družstev (jejich počet zůstane zachován), vrátí se první karta a skryje se zobrazená odpověď.</p><div class="modal-actions"><button class="btn ghost" id="cancelReset">Zrušit</button><button class="btn gold" id="confirmReset">Vynulovat a začít znovu</button></div></div></div>
+<script>
+'use strict';
+const CARDS=[
+  {
+    "category": "Obrázek · Poznávačka",
+    "q": "Do které ze tří skupin patří živočich na schématu? Uveď dva znaky.",
+    "a": "Plži",
+    "why": "Napoví stočená ulita a široká svalnatá noha. Vidět jsou i hlavová tykadla.",
+    "img": "snail",
+    "icon": "🔍"
+  },
+  {
+    "category": "Mlži · Stavba těla",
+    "q": "Co zavírá lastury mlže a co je po uvolnění svalů obvykle rozevírá?",
+    "a": "Svěrací svaly a pružný vaz",
+    "why": "Svěrací svaly lastury přitahují k sobě. Pružný vaz v oblasti zámku působí opačně.",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Všichni měkkýši mají v dospělosti vnější schránku.",
+    "a": "NE",
+    "why": "Chobotnice ani nazí plži nemají vnější schránku. Sépie má schránku uvnitř těla.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Obrázek · Poznávačka",
+    "q": "Je to ulita, nebo lastura? Do které skupiny patří její majitel?",
+    "a": "Dvě lastury mlže",
+    "why": "Schránka sestává ze dvou dílů, které jsou na hřbetní straně spojené. Ulita plže je jednodílná.",
+    "img": "bivalve",
+    "icon": "🔍"
+  },
+  {
+    "category": "Plži · Potrava",
+    "q": "Hlemýžď seškrabuje potravu. Jaký orgán při tom používá a jak vypadá?",
+    "a": "Radula",
+    "why": "Je to páska s řadami drobných zoubků, která potravu obrušuje nebo zachycuje.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Souvislosti",
+    "q": "Proč žábry filtrujícího mlže souvisejí nejen s dýcháním, ale i s výživou?",
+    "a": "Zajišťují výměnu plynů a zachycují potravu",
+    "why": "Drobné částice z vody ulpí na žábrách a řasinky je posouvají dál směrem k ústům.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Obrázek · Poznávačka",
+    "q": "Kolik ramen vidíš? Do které skupiny patří živočich?",
+    "a": "Osm ramen; hlavonožci",
+    "why": "Schéma znázorňuje chobotnici. Ramena s přísavkami obklopují ústa.",
+    "img": "octopus",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Mlži obvykle seškrabují potravu radulou.",
+    "a": "NE",
+    "why": "Mlži radulu nemají. Mnozí získávají potravu filtrací vody.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Hlavonožci · Pohyb",
+    "q": "Jak se může oliheň rychle pohybovat proudovým pohonem?",
+    "a": "Vypudí vodu z plášťové dutiny nálevkou",
+    "why": "Stah pláště vytlačí vodu směrovanou nálevkou. Tělo se pohne na opačnou stranu.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Obrázek · Proudění vody",
+    "q": "Kterým otvorem voda vstupuje a kterým odchází? Šipky ukazují směr proudu.",
+    "a": "Vstup A, výstup B",
+    "why": "Voda vstupuje přijímacím otvorem, proudí kolem žaber a opouští plášťovou dutinu odváděcím otvorem.",
+    "img": "flow",
+    "icon": "🔍"
+  },
+  {
+    "category": "Poznej skupinu",
+    "q": "Kterou skupinu prozrazuje dvojice lastur a silně redukovaná hlava?",
+    "a": "Mlži",
+    "why": "Plži a hlavonožci mají zřetelnější hlavovou část. Pro mlže je typická dvojdílná schránka.",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Plášť se u měkkýšů se schránkou podílí na její tvorbě.",
+    "a": "ANO",
+    "why": "Příslušné části pláště vylučují materiál schránky.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Plži · Dýchání",
+    "q": "Která část těla suchozemského hlemýždě nahrazuje žábry?",
+    "a": "Silně prokrvená stěna plášťové dutiny",
+    "why": "Dutina funguje jako plicní vak. Výměna plynů probíhá přes její stěnu.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Obrázek · Anatomie",
+    "q": "Šipka míří na část těla, kterou se živočich pohybuje po podkladu. Co je to?",
+    "a": "Svalnatá noha",
+    "why": "Vlny svalových stahů na spodní straně a sliz pomáhají plži při lezení.",
+    "img": "foot",
+    "icon": "🔍"
+  },
+  {
+    "category": "Hlavonožci · Ochrana",
+    "q": "Jak může oblak inkoustu pomoct sépii při útěku?",
+    "a": "Zmate predátora a zakryje únik",
+    "why": "Vypuštěný oblak může odvést pozornost, zatímco sépie změní směr nebo rychle odplave.",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Hlavonožci mají uzavřenou cévní soustavu.",
+    "a": "ANO",
+    "why": "Na rozdíl od většiny ostatních měkkýšů u nich krev obíhá v cévách.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Mlži · Rozmnožování",
+    "q": "Co je glochidie a jak se některým sladkovodním mlžům díky ní daří šířit?",
+    "a": "Larva, která se dočasně přichycuje k rybě",
+    "why": "U mlžů jako škeble či velevrub se larvy určitou dobu vyvíjejí na žábrách nebo ploutvích hostitelské ryby.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Plži · Smysly",
+    "q": "Na kterém páru tykadel má hlemýžď zahradní oči?",
+    "a": "Na delším horním páru",
+    "why": "Oči najdeme na vrcholcích delších tykadel.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Obrázek · Srovnání",
+    "q": "Porovnej schránky A a B. Která je jednodílná a která vznikla spojením dvou lastur?",
+    "a": "A je jednodílná ulita; B má dvě lastury",
+    "why": "Stočený tvar sám o sobě není univerzální. Rozhodující tady je jeden díl proti dvěma spojeným dílům.",
+    "img": "compare",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Každý vodní plž dýchá žábrami.",
+    "a": "NE",
+    "why": "Například plovatka musí k hladině pro vzduch; používá prokrvenou plášťovou dutinu.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Mlži · Přichycení",
+    "q": "Jak se slávka udrží na skále i v příboji?",
+    "a": "Byssovými vlákny",
+    "why": "Vytváří pevná vlákna, která ji kotví k podkladu.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Hlavonožci · Schránka",
+    "q": "Který z těchto hlavonožců má vnější vinutou schránku: sépie, chobotnice, nebo loděnka?",
+    "a": "Loděnka",
+    "why": "Vnější schránka loděnky je členěna přepážkami na komůrky. Sépie má vnitřní schránku.",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Chobotnice a oliheň mají každá přesně osm končetin kolem úst.",
+    "a": "NE",
+    "why": "Chobotnice má osm ramen. Oliheň má osm kratších ramen a dvě delší lapací chapadla.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Anatomie",
+    "q": "Jak se jmenuje prostor mezi pláštěm a tělem, v němž se u řady vodních měkkýšů nacházejí žábry?",
+    "a": "Plášťová dutina",
+    "why": "U řady vodních měkkýšů přes tuto dutinu proudí voda a omývá žábry.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Hlavonožci · Smysly",
+    "q": "Jaký užitek má pro aktivně lovícího hlavonožce dobrý zrak? Uveď dva příklady.",
+    "a": "Vyhledávání a přesný útok na kořist",
+    "why": "Pomáhá rozlišit kořist od pozadí, sledovat její pohyb a načasovat útok. Přijatelné je i včasné odhalení predátora.",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "U plžů je svalnatá noha hlavním orgánem pohybu po podkladu.",
+    "a": "ANO",
+    "why": "Pohyb umožňují svalové stahy nohy; u lezoucích plžů pomáhá sliz.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Společná stavba",
+    "q": "Jmenuj tři základní části tělního plánu měkkýšů, které lze srovnat i u různě tvarovaných zástupců.",
+    "a": "Svalnatá noha, útrobní vak a plášť",
+    "why": "Například u hlavonožců se části nohy přeměnily v ramena a nálevku.",
+    "icon": "🔍"
+  },
+  {
+    "category": "Souvislosti",
+    "q": "Proč nemusí filtrující slávka aktivně pronásledovat kořist jako sépie?",
+    "a": "Přijímá drobné částice z proudu vody",
+    "why": "Potravu přivádí voda. Sépie je aktivní predátor a k lovu využívá smysly, pohyb a lapací chapadla.",
+    "icon": "🔍"
+  },
+  {
+    "category": "ANO / NE",
+    "q": "Lastury škeble jsou dvě oddělené ulity spojené dohromady až během života.",
+    "a": "NE",
+    "why": "Obě lastury jsou dvě části jedné schránky. Nejde o dvojici samostatných ulit.",
+    "icon": "⚖️"
+  },
+  {
+    "category": "Finále · Tři skupiny",
+    "q": "Zařaď hlemýždě zahradního, škebli a sépii. Ke každému přiřaď jeden typický poznávací znak.",
+    "a": "Hlemýžď: plž. Škeble: mlž. Sépie: hlavonožec.",
+    "why": "Například stočená ulita a široká noha; dvojice lastur; ramena a lapací chapadla, případně vnitřní sépiová kost.",
+    "icon": "🔍"
+  }
+];
+const PICTURES={"snail":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"Živočich s vinutou schránkou, tykadly a širokou spodní částí těla.\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"220\" rx=\"20\" fill=\"#122d42\" stroke=\"#4b7282\" stroke-width=\"2\"/><g stroke=\"#223646\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M66 158q39-27 79-19l109 2q20-6 28-29 9-22 26-18 17 2 17 25l-4 26q7 12-4 22H98q-25 0-32-9Z\" fill=\"#87c990\"/><path d=\"M300 103l-13-31m26 27 19-30\" fill=\"none\"/><circle cx=\"287\" cy=\"72\" r=\"4\" fill=\"#101c2a\"/><circle cx=\"332\" cy=\"69\" r=\"4\" fill=\"#101c2a\"/><path d=\"M133 143q-23-18-17-52 8-50 67-51 49-1 67 34 19 43-12 69Z\" fill=\"#d69666\"/><path d=\"M226 112q-11 26-60 12-24-9-24-35 2-27 35-31 31-4 43 21 9 23-19 31-23 5-30-10-4-10 10-16\" fill=\"none\" stroke=\"#71432f\"/></g></svg>","bivalve":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"Schránka sestává ze dvou pootevřených dílů, vlevo spojených.\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"220\" rx=\"20\" fill=\"#122d42\" stroke=\"#4b7282\" stroke-width=\"2\"/><g stroke=\"#223646\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M104 84q48-40 142-32 84 7 76 48-15 35-95 34-88-3-123-50Z\" fill=\"#728eb1\"/><path d=\"M104 84q45 13 119 27 58 11 99-11 1 36-49 57-68 29-134 0-43-20-35-73Z\" fill=\"#b3c9df\"/><path d=\"M104 84q22-10 48-10m-40 18q53 31 130 34 37 2 65-10m-176 24q57 25 128 10m-118-59q65-32 151-10\" fill=\"none\" stroke=\"#456979\" stroke-width=\"2.5\"/><path d=\"M104 84q21-12 48-10\" stroke=\"#e5c786\" stroke-width=\"7\"/></g></svg>","octopus":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"Mořský živočich s očima a osmi zřetelně oddělenými rameny s přísavkami.\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"220\" rx=\"20\" fill=\"#122d42\" stroke=\"#4b7282\" stroke-width=\"2\"/><g stroke=\"#223646\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g fill=\"none\" stroke=\"#c085b8\" stroke-width=\"13\"><path d=\"M177 106Q148 102 122 131T65 128\"/><path d=\"M178 118Q149 124 129 154T83 170\"/><path d=\"M187 124Q164 143 162 169T123 191\"/><path d=\"M202 125Q188 154 188 176T167 200\"/><path d=\"M217 125Q227 158 213 180T212 202\"/><path d=\"M228 122Q252 141 251 177T273 195\"/><path d=\"M236 115Q268 125 282 151T331 170\"/><path d=\"M238 106Q271 106 292 122T352 121\"/></g><path d=\"M166 99q-5-49 31-57 46-9 54 37 3 21-12 40-30 30-59 8-12-10-14-28Z\" fill=\"#c085b8\"/><g fill=\"#f3e5a1\" stroke=\"#5d3863\" stroke-width=\"3\"><circle cx=\"189\" cy=\"104\" r=\"7\"/><circle cx=\"228\" cy=\"103\" r=\"7\"/></g><g fill=\"#f1c1df\" stroke=\"none\"><circle cx=\"132\" cy=\"122\" r=\"3\"/><circle cx=\"127\" cy=\"155\" r=\"3\"/><circle cx=\"162\" cy=\"167\" r=\"3\"/><circle cx=\"189\" cy=\"168\" r=\"3\"/><circle cx=\"222\" cy=\"157\" r=\"3\"/><circle cx=\"249\" cy=\"159\" r=\"3\"/><circle cx=\"279\" cy=\"148\" r=\"3\"/><circle cx=\"283\" cy=\"116\" r=\"3\"/></g></g></svg>","flow":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"U spodního otvoru A šipka směřuje dovnitř. U horního otvoru B šipka směřuje ven.\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"220\" rx=\"20\" fill=\"#122d42\" stroke=\"#4b7282\" stroke-width=\"2\"/><g stroke=\"#223646\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><defs><marker id=\"arrow\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5 0 7Z\" fill=\"#ffda91\" stroke=\"none\"/></marker></defs><path d=\"M53 108Q65 52 149 42q82-10 128 22h49v24h-47v36h47v25h-51q-61 32-132 23-93-11-90-64Z\" fill=\"#45697d\"/><path d=\"M102 97q47-40 128-26M100 110q59-36 131-25M104 123q58-30 125-24M119 133q56-24 110-22\" stroke=\"#c298af\" stroke-width=\"5\" fill=\"none\"/><g fill=\"none\" stroke=\"#ffda91\" stroke-width=\"4\" marker-end=\"url(#arrow)\"><path d=\"M357 138H285\"/><path d=\"M257 137q-116 32-172-14-23-37 47-57\"/><path d=\"M214 75h143\"/></g><g stroke=\"none\" fill=\"#fff5c8\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"system-ui\"><text x=\"375\" y=\"146\">A</text><text x=\"375\" y=\"82\">B</text></g></g></svg>","foot":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"Šipka zespodu míří na širokou spodní část těla pod schránkou.\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"220\" rx=\"20\" fill=\"#122d42\" stroke=\"#4b7282\" stroke-width=\"2\"/><g stroke=\"#223646\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M66 158q39-27 79-19l109 2q20-6 28-29 9-22 26-18 17 2 17 25l-4 26q7 12-4 22H98q-25 0-32-9Z\" fill=\"#87c990\"/><path d=\"M300 103l-13-31m26 27 19-30\" fill=\"none\"/><circle cx=\"287\" cy=\"72\" r=\"4\" fill=\"#101c2a\"/><circle cx=\"332\" cy=\"69\" r=\"4\" fill=\"#101c2a\"/><path d=\"M133 143q-23-18-17-52 8-50 67-51 49-1 67 34 19 43-12 69Z\" fill=\"#d69666\"/><path d=\"M226 112q-11 26-60 12-24-9-24-35 2-27 35-31 31-4 43 21 9 23-19 31-23 5-30-10-4-10 10-16\" fill=\"none\" stroke=\"#71432f\"/><defs><marker id=\"arrow\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5 0 7Z\" fill=\"#ffda91\" stroke=\"none\"/></marker></defs><path d=\"M220 207v-31\" fill=\"none\" stroke=\"#ffda91\" stroke-width=\"4\" marker-end=\"url(#arrow)\"/></g></svg>","compare":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"Schránka A je spirálovitá. Schránka B má dva díly spojené po straně. Náčrty nejsou ve stejném měřítku.\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"220\" rx=\"20\" fill=\"#122d42\" stroke=\"#4b7282\" stroke-width=\"2\"/><g stroke=\"#223646\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(-19 20) scale(.8)\"><path d=\"M107 154q-30-25-24-60 8-56 70-61 55-4 75 29 23 37-15 67l-38 25Z\" fill=\"#d69666\"/><path d=\"M205 102q-15 27-54 19-29-6-34-27-6-24 27-37 35-9 47 15 11 18-11 27-18 6-24-6\" fill=\"none\" stroke=\"#71432f\"/></g><g transform=\"translate(158 35) scale(.72)\"><path d=\"M104 84q48-40 142-32 84 7 76 48-15 35-95 34-88-3-123-50Z\" fill=\"#728eb1\"/><path d=\"M104 84q45 13 119 27 58 11 99-11 1 36-49 57-68 29-134 0-43-20-35-73Z\" fill=\"#b3c9df\"/><path d=\"M104 84q22-10 48-10m-40 18q53 31 130 34 37 2 65-10m-176 24q57 25 128 10m-118-59q65-32 151-10\" fill=\"none\" stroke=\"#456979\" stroke-width=\"2.5\"/><path d=\"M104 84q21-12 48-10\" stroke=\"#e5c786\" stroke-width=\"7\"/></g><g stroke=\"none\" fill=\"#fff5c8\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"system-ui\"><text x=\"109\" y=\"190\">A</text><text x=\"311\" y=\"190\">B</text></g></g></svg>"};
+const STORAGE='mekkysi-2a-detektivove-v1';
+const OLD_STORAGE='mekkysi-2a-detektivove-none';
+const $=id=>document.getElementById(id);
+const initial=()=>({order:Array.from({length:CARDS.length},(_,i)=>i),idx:0,shown:false,scores:[0,0,0,0]});
+let state=initial();
+try{
+ const saved=JSON.parse(localStorage.getItem(STORAGE));
+ if(saved && Array.isArray(saved.scores) && saved.scores.length>=1 && saved.scores.length<=12){
+   state.scores=saved.scores.map(n=>Math.max(0,Math.floor(Number(n)||0)));
+   if(Array.isArray(saved.order) && saved.order.length===CARDS.length && new Set(saved.order).size===CARDS.length && saved.order.every(n=>Number.isInteger(n)&&n>=0&&n<CARDS.length)){
+     state.order=saved.order; state.idx=Math.min(CARDS.length-1,Math.max(0,Math.floor(Number(saved.idx)||0))); state.shown=!!saved.shown;
+   }
+ }else{
+   const old=JSON.parse(localStorage.getItem(OLD_STORAGE));
+   if(old&&Array.isArray(old.scores)&&old.scores.length>=1&&old.scores.length<=12){state.scores=old.scores.map(n=>Math.max(0,Math.floor(Number(n)||0)));}
+ }
+}catch(e){}
+function save(){try{localStorage.setItem(STORAGE,JSON.stringify(state));}catch(e){}}
+function renderQuiz(){const c=CARDS[state.order[state.idx]];$('category').textContent=c.category;$('counter').textContent=`Karta ${state.idx+1} / ${CARDS.length}`;$('progress').style.width=`${100*(state.idx+1)/CARDS.length}%`;$('glyph').textContent=c.icon;$('glyph').classList.toggle('hidden',!!c.img);$('illustration').classList.toggle('hidden',!c.img);$('illustration').innerHTML=c.img?PICTURES[c.img]:'';$('question').textContent=c.q;$('answerTitle').textContent=c.a;$('answerWhy').textContent=c.why;$('answer').classList.toggle('hidden',!state.shown);$('reveal').textContent=state.shown?'Skrýt odpověď':'Odhalit odpověď';$('prev').disabled=state.idx===0;$('next').disabled=state.idx===CARDS.length-1;}
+function renderTeams(){for(const suffix of ['']){$('teamCount'+suffix).textContent=`${state.scores.length} ${state.scores.length===1?'tým':state.scores.length>=2&&state.scores.length<=4?'týmy':'týmů'}`;$('teams'+suffix).innerHTML=state.scores.map((n,i)=>`<div class="team"><div class="team-title">DRUŽSTVO ${i+1}</div><div class="points">${n}</div><div class="stepper"><button data-team="${i}" data-delta="-1" aria-label="Odečíst bod družstvu ${i+1}">−</button><button class="add" data-team="${i}" data-delta="1" aria-label="Přidat bod družstvu ${i+1}">+</button></div></div>`).join('');}
+document.querySelectorAll('[data-team-count]').forEach(btn=>{btn.disabled=Number(btn.dataset.teamCount)<0?state.scores.length<=1:state.scores.length>=12;});const max=Math.max(...state.scores);const leaders=state.scores.map((n,i)=>n===max?i+1:null).filter(Boolean);let msg='';if(max>0&&leaders.length===1)msg=`🏆 Průběžně vede družstvo ${leaders[0]} (${max} bodů).`;else if(max>0&&leaders.length<state.scores.length)msg=`🤝 Remíza: družstva ${leaders.join(', ')} (${max} bodů).`;$('winner').textContent=msg;}
+function render(){renderQuiz();renderTeams();}
+$('prev').addEventListener('click',()=>{if(state.idx>0){state.idx--;state.shown=false;save();renderQuiz();}});
+$('next').addEventListener('click',()=>{if(state.idx<CARDS.length-1){state.idx++;state.shown=false;save();renderQuiz();}});
+$('reveal').addEventListener('click',()=>{state.shown=!state.shown;save();renderQuiz();});
+
+
+$('shuffle').addEventListener('click',()=>{for(let i=state.order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[state.order[i],state.order[j]]=[state.order[j],state.order[i]];}state.idx=0;state.shown=false;save();renderQuiz();});
+function fullscreen(){if(document.fullscreenElement){document.exitFullscreen?.();}else{document.documentElement.requestFullscreen?.().catch(()=>{});}}
+$('full').addEventListener('click',fullscreen);
+document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'⛶ Ukončit celou obrazovku':'⛶ Celá obrazovka';});
+document.addEventListener('click',e=>{const countButton=e.target.closest('[data-team-count]');if(countButton){const change=Number(countButton.dataset.teamCount);if(change>0&&state.scores.length<12)state.scores.push(0);else if(change<0&&state.scores.length>1)state.scores.pop();save();renderTeams();return;}const step=e.target.closest('[data-team]');if(step){const i=Number(step.dataset.team),delta=Number(step.dataset.delta);state.scores[i]=Math.max(0,state.scores[i]+delta);save();renderTeams();}});
+for(const id of ['reset'])$(id).addEventListener('click',()=>{$('confirmModal').classList.remove('hidden');$('cancelReset').focus();});
+function closeModal(){$('confirmModal').classList.add('hidden');}
+$('cancelReset').addEventListener('click',closeModal);
+$('confirmReset').addEventListener('click',()=>{const teamCount=state.scores.length;state=initial();state.scores=Array(teamCount).fill(0);save();render();closeModal();});
+$('confirmModal').addEventListener('click',e=>{if(e.target===$('confirmModal'))closeModal();});
+document.addEventListener('keydown',e=>{if(!$('confirmModal').classList.contains('hidden')){if(e.key==='Escape')closeModal();return;}if(e.target.matches('button,input,textarea'))return;if(e.key==='f'||e.key==='F'){e.preventDefault();fullscreen();}else if(e.key==='ArrowRight'){$('next').click();}else if(e.key==='ArrowLeft'){$('prev').click();}else if(e.code==='Space'){e.preventDefault();$('reveal').click();}});
+render();
+</script>
+</body>
+</html>
